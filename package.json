@@ -27,7 +27,7 @@
     "url": "git+https://github.com/YouKnowJP/Tilewright.git"
   },
   "devDependencies": {
-    "playwright": "1.64.1"
+    "playwright": "1.65.1"
   },
   "homepage": "https://youknowjp.github.io/Tilewright/",
   "bugs": {
